@@ -1,9 +1,9 @@
 cask "azahar" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "2127.0.1"
-  sha256 arm:   "20bc20f5c71e2c10c55876a23e46b77a05af7f93665cddd68eb4d2b8cdc97482",
-         intel: "dfcffc38877f2e80807d28fb169d0ebc7024d4bbb7283e80affaac571973d208"
+  version "2127.1"
+  sha256 arm:   "b4aa67f86ac69985d56f6e7e7d3b7e0c9e1e79411c761ace7f313a26aa839848",
+         intel: "db6e35f104baac97037010abd31ca3671b6d54601502c0bc83724de7b8b64255"
 
   url "https://github.com/azahar-emu/azahar/releases/download/#{version}/azahar-macos-#{arch}-#{version}.zip"
   name "Azahar"
