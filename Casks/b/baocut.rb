@@ -1,6 +1,6 @@
 cask "baocut" do
-  version "3.21.2,104"
-  sha256 "cb88d4d2a8d81d88186b5f310d40106763f448ecec2d407cf4022c4c2a322f20"
+  version "3.21.3,105"
+  sha256 "96092ccc749bc8227d504ae81bd2f22bde22612d08c3eda687a44aae5c179c8e"
 
   url "https://github.com/JimLiu/baocut/releases/download/baocut-v#{version.csv.first}-build.#{version.csv.second}/BaoCut-#{version.csv.first}-build.#{version.csv.second}-aarch64-apple-darwin.dmg"
   name "BaoCut"
