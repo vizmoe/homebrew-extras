@@ -1,9 +1,9 @@
 cask "scarf" do
   arch arm: "ARM64", intel: "Universal"
 
-  version "3.9.1"
-  sha256 arm:   "b00a0237a61db74d9d00bc7781d7b616f710bb8c102e9640a30b40915bb8517c",
-         intel: "2257dd22013098964cfa9069438c63b22b3f0a8b45b3276d1bcc7e9848bfb79f"
+  version "3.9.2"
+  sha256 arm:   "07e1c7d0d80b9c8f0a00bd1de996778ad5f31e77c1e90859bee16f7e5c84f6c5",
+         intel: "ce80f2f861d15849c2ed5f6e87416052071ac9ddbd8c766c3ece4cbcfdd395d8"
 
   url "https://github.com/awizemann/scarf/releases/download/v#{version}/Scarf-v#{version}-#{arch}.zip"
   name "Scarf"
