@@ -1,9 +1,9 @@
 cask "mygo-music" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.26"
-  sha256 arm:   "477391ea53a2cda47dfa9428f8a1bc50c0cf3e91598b05b31a09ddc28420967d",
-         intel: "201debff855a249b56af0b72b79793916ada60f68dc23535cce0b4fdf4e65216"
+  version "0.1.27"
+  sha256 arm:   "82a5569d9d018e1825cc00d59951609e3043e045699f8eb1a4cd4521bc8c016b",
+         intel: "750577746ffa806ccf3d87c7433e694b8077d6a6d97cd43e9a42140ba1ab327e"
 
   url "https://github.com/egoist/mygo-music/releases/download/v#{version}/mygo-music-#{version}-#{arch}.dmg"
   name "MyGo Music"
