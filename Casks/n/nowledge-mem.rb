@@ -1,9 +1,9 @@
 cask "nowledge-mem" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.10.137"
-  sha256 arm:   "2dea5c3872ca22ef82ab83385dcd7bebc3f8bd6fd59bc0aa166d82ea96bbb10b",
-         intel: "d681e7a5fc033db8092bc44a5c9785f1fc17b1883e203810494ceb3e555ba0ba"
+  version "0.10.138"
+  sha256 arm:   "47885c4c51e87a23d3ff490b4b23ac9ff42825dff70cb06120b297971bab4e44",
+         intel: "869ae5a2ad235ca278f7d307d1192661486d1c20130c1992b6a9805e2dd8c4fe"
 
   url "https://download-mem.nowledge.co/app/#{version}/#{arch}-apple-darwin.dmg"
   name "Nowledge Mem"
