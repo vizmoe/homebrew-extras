@@ -1,6 +1,6 @@
 cask "clicknow" do
-  version "1.22.4"
-  sha256 "e905fb2c7f738cbce1ac569ebb9a44dca3153c6b3ee3a93bf2b33221c1f499ae"
+  version "1.22.5"
+  sha256 "345ea3155c19d496c5ff187ca316459bfecb93b1afc52f3230456338b0a122ed"
 
   url "https://github.com/laike9m/Clicknow/releases/download/#{version}/Clicknow-#{version}.dmg"
   name "Clicknow"
