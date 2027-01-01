@@ -1,9 +1,9 @@
 cask "clouddrive2" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.2.6,36,36"
-  sha256 arm:   "0a679a4fef7099fef989012c270faeb1f262d88cd5d12293769de783d6fa9fb4",
-         intel: "3d0bd90ae94313ea5f1f330e8d58e0429503cb185795f67fba2eb274c48ad667"
+  version "1.2.7,38,37"
+  sha256 arm:   "b5f219b9ed0f51650a0f59f455c65adea5426f1a8ec0cbfb6b6c3417090c17cc",
+         intel: "67012a08c2cb2a8824c1fc910b36f72b49d2a1b58b6d4af6e645e09045712d25"
 
   # Upstream's macOS asset build can differ from the release tag's build.
   url "https://github.com/cloud-fs/cloud-fs.github.io/releases/download/app-v#{version.csv.first}-#{version.csv.third}/CloudDrive2-#{version.csv.first}-#{version.csv.second}-macos-#{arch}.dmg"
